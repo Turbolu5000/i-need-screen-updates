@@ -1,5 +1,83 @@
-# I have some tasks but I need screen: Updates
+<p align="center">
+  <img src="images/icon.png" width="128" alt="App icon: a phone with a check mark, milled into brushed aluminium">
+</p>
 
-Fertige APKs der Android-App. Die App holt sich neue Versionen von hier selbst.
+<h1 align="center">I have some tasks but I need screen</h1>
 
-**Zum ersten Mal installieren:** `i-need-screen.apk` aus dem [neuesten Release](../../releases/latest) aufs Handy laden und öffnen (Android 8 oder neuer).
+<p align="center">
+  The Android to-do app that takes your screen hostage until the job is done.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Turbolu5000/i-need-screen-updates/releases/latest/download/i-need-screen.apk"><b>Download the latest APK</b></a>
+  · Android 8 or newer
+</p>
+
+Reminders are easy to swipe away. These aren't. Every task that is due sits on top of your home screen and your apps as a tile of brushed aluminium, right where you were about to tap. The only way to get rid of it is to do the task and hold the tile to check it off.
+
+<p align="center">
+  <img src="images/home.png" width="230" alt="Home screen with five aluminium tiles covering app icons, one of them opened to show its title">
+  <img src="images/list.png" width="200" alt="Task list with sections for due, upcoming and completed tasks">
+  <img src="images/edit.png" width="200" alt="Editing a daily task with three reminder times">
+  <img src="images/symbols.png" width="200" alt="Symbol picker with categories">
+</p>
+<p align="center"><sub>First picture: illustration of the tiles on a home screen. The others show the app itself.</sub></p>
+
+## How it works
+
+| You do this | This happens |
+|---|---|
+| **Tap** a tile | It folds open and shows the full task |
+| **Hold** a tile for about a second | It fills up and disappears: task done |
+| Ignore it | It stays |
+
+At most six tiles are shown at once, and the next ones move up as you check tasks off. The space between the tiles stays usable. On Android 12 and newer, the tiles get out of the way during phone calls.
+
+## Features
+
+- **One-off or recurring tasks:** daily, weekly, every two weeks, monthly, yearly, or every X days, weeks, months or years
+- **Several times a day** for a single task, for example 8:00, 13:00 and 20:00
+- **172 symbols**, or simply the first letter of the task
+- **Vacation mode** hides the tiles while tasks still become due. You decide which ones may cover the screen anyway.
+- **Undo** after checking off or deleting a task in the app
+- **Export and import** all tasks as a file
+- **Tablets and foldables:** list and editor side by side, plus keyboard shortcuts
+- **Updates inside the app**
+
+Missed dates of a recurring task don't pile up: check it off once and it continues with the next date.
+
+> [!NOTE]
+> The app is currently available in **German only**.
+
+## Installation
+
+1. On your phone, download [`i-need-screen.apk`](https://github.com/Turbolu5000/i-need-screen-updates/releases/latest/download/i-need-screen.apk) and open it. Android asks you to allow installs from your browser first.
+2. Open the app and follow the card at the top to allow **"Display over other apps"**. Without this permission there are no tiles.
+3. Add a task that is due now and go back to your home screen.
+
+**The switch is greyed out?** Android 13 and newer restrict this permission for apps from outside the Play Store. Open the app info, tap ⋮ and choose **"Allow restricted settings"**, then try again.
+
+**The tiles disappear after a while?** Your phone's battery saver is stopping the app. Set battery usage to **"Unrestricted"** in the app info.
+
+## Updates
+
+The app looks for a new version once a day when you open it, and offers it at the top of the list. Your tasks are kept. The first time, Android asks you to allow the app to install updates. You can also check yourself with *"Nach Updates suchen"* at the bottom of the list.
+
+Each download is compared with its published SHA-256 checksum, and Android only accepts updates signed with the same key as the installed app.
+
+## Permissions and privacy
+
+No account, no ads, no tracking. Your tasks are stored on your phone. They only leave it if you export them, or as part of Android's own backup if you have that turned on.
+
+| Permission | What it is for |
+|---|---|
+| Display over other apps | Showing the tiles |
+| Foreground service, start after reboot | Keeping the tiles there |
+| Notifications (optional) | A status line with the number of due tasks |
+| Internet, install apps | Fetching updates from this repository, nothing else |
+
+## Good to know
+
+- Android does not let any app cover the status bar or the lock screen.
+- Some apps and system dialogs, such as banking apps, hide the tiles while they are open.
+- This repository only contains the finished app. The source code is not public.
