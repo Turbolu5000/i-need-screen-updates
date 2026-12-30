@@ -16,28 +16,30 @@
 Reminders are easy to swipe away. These aren't. Every task that is due sits on top of your home screen and your apps as a tile of brushed aluminium, right where you were about to tap. It stays there until you do the task and hold the tile to check it off.
 
 <p align="center">
-  <img src="images/home.png" width="24%" alt="Home screen with five aluminium tiles covering app icons, one of them opened to show its title">
+  <img src="images/home.png" width="24%" alt="Home screen with aluminium tiles in the top left corner, one of them opened to show its title">
+  <img src="images/black.png" width="24%" alt="Home screen with larger black, rounded tiles in the bottom right corner">
   <img src="images/list.png" width="24%" alt="Task list with sections for due, upcoming and completed tasks">
   <img src="images/edit.png" width="24%" alt="Editing a daily task with three reminder times">
-  <img src="images/symbols.png" width="24%" alt="Symbol picker with categories">
 </p>
-<p align="center"><sub>First picture: illustration of the tiles on a home screen. The others show the app itself.</sub></p>
+<p align="center"><sub>The first two pictures are illustrations of the tiles on a home screen. The others show the app itself.</sub></p>
 
 ## How it works
 
 | You do this | This happens |
 |---|---|
-| **Tap** a tile | It folds open and shows the full task |
+| **Tap** a tile | It pops up and shows the full task |
 | **Hold** a tile for about a second | It fills up and disappears: task done |
 | Ignore it | It stays |
 
-At most six tiles are shown at once, and the next ones move up as you check tasks off. The space between the tiles stays usable. On Android 12 and newer, the tiles get out of the way during phone calls.
+Tiles start in the top left corner, five in a row and six at most. The next ones move up as you check tasks off, and at least one row of your screen always stays free. On Android 12 and newer, the tiles get out of the way during phone calls.
 
 ## Features
 
 - **One-off or recurring tasks:** daily, weekly, every two weeks, monthly, yearly, or every X days, weeks, months or years
 - **Several times a day** for a single task, for example 8:00, 13:00 and 20:00
 - **172 symbols**, or simply the first letter of the task
+- **Make it yours:** aluminium or black tiles, sharp or rounded corners, tile size, number of tiles, and where on the screen they start (any corner, top, bottom or random)
+- **English and German**
 - **Vacation mode** hides the tiles while tasks still become due. You decide which ones may cover the screen anyway.
 - **Undo** after checking off or deleting a task in the app
 - **Export and import** all tasks as a file
@@ -46,8 +48,13 @@ At most six tiles are shown at once, and the next ones move up as you check task
 
 Missed dates of a recurring task don't pile up: check it off once and it continues with the next date.
 
-> [!NOTE]
-> The app is currently available in **German only**.
+<details>
+<summary>Settings and symbols</summary>
+<p align="center">
+  <img src="images/settings.png" width="40%" alt="Settings for language, tile material, corners, size, number and starting position">
+  <img src="images/symbols.png" width="40%" alt="Symbol picker with categories">
+</p>
+</details>
 
 ## Installation
 
@@ -61,7 +68,7 @@ Missed dates of a recurring task don't pile up: check it off once and it continu
 
 ## Updates
 
-The app looks for a new version once a day when you open it, and offers it at the top of the list. Your tasks are kept. The first time, Android asks you to allow the app to install updates. You can also check yourself with *"Nach Updates suchen"* at the bottom of the list.
+The app looks for a new version once a day when you open it, and offers it at the top of the list. Your tasks are kept. The first time, Android asks you to allow the app to install updates. You can also tap **"Check for updates"** in the settings.
 
 Each download is compared with its published SHA-256 checksum, and Android only accepts updates signed with the same key as the installed app.
 
