@@ -38,7 +38,7 @@ Tiles start in the top left corner, five in a row and six at most. The next ones
 - **One-off or recurring tasks:** daily, weekly, every two weeks, monthly, yearly, or every X days, weeks, months or years
 - **Several times a day** for a single task, for example 8:00, 13:00 and 20:00
 - **172 symbols**, or simply the first letter of the task
-- **Make it yours:** aluminium or black tiles, sharp or rounded corners, tile size, number of tiles, and where on the screen they start (any corner, top, bottom or random)
+- **Make it yours:** aluminium, black metal or plain matte black tiles, sharp or rounded corners, tile size, number of tiles, and where on the screen they start (any corner, top, bottom or random)
 - **English and German**
 - **Vacation mode** hides the tiles while tasks still become due. You decide which ones may cover the screen anyway.
 - **Undo** after checking off or deleting a task in the app
