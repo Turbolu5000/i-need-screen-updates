@@ -35,10 +35,11 @@ Tiles start in the top left corner, five in a row and six at most. The next ones
 
 ## Features
 
-- **One-off or recurring tasks:** daily, weekly, every two weeks, monthly, yearly, or every X days, weeks, months or years
+- **One-off or recurring tasks:** daily, weekly, every two weeks, monthly, yearly, or every X days, weeks, months or years, forever or until an end date
 - **Several times a day** for a single task, for example 8:00, 13:00 and 20:00
 - **172 symbols**, or simply the first letter of the task
-- **Make it yours:** aluminium, black metal or plain matte black tiles, sharp or rounded corners, tile size, number of tiles, and where on the screen they start (any corner, top, bottom or random)
+- **Make it yours:** aluminium, black metal or matte black tiles, or your own colours with a colour wheel, sharp or rounded corners, tile size, number of tiles, and where on the screen they start (any corner, top, bottom or random)
+- **Home screen only, or with exceptions:** hide the tiles while any app is open, or only over apps you choose
 - **English and German**
 - **Vacation mode** hides the tiles while tasks still become due. You decide which ones may cover the screen anyway.
 - **Undo** after checking off or deleting a task in the app
@@ -49,9 +50,9 @@ Tiles start in the top left corner, five in a row and six at most. The next ones
 Missed dates of a recurring task don't pile up: check it off once and it continues with the next date.
 
 <details>
-<summary>Settings and symbols</summary>
+<summary>Design and symbols</summary>
 <p align="center">
-  <img src="images/settings.png" width="40%" alt="Settings for language, tile material, corners, size, number and starting position">
+  <img src="images/settings.png" width="40%" alt="Design options for tile material, corners, size, number and starting position">
   <img src="images/symbols.png" width="40%" alt="Symbol picker with categories">
 </p>
 </details>
@@ -68,7 +69,7 @@ Missed dates of a recurring task don't pile up: check it off once and it continu
 
 ## Updates
 
-The app looks for a new version once a day when you open it, and offers it at the top of the list. Your tasks are kept. The first time, Android asks you to allow the app to install updates. You can also tap **"Check for updates"** in the settings.
+The app looks for a new version once a day when you open it, and offers it at the top of the list, together with a short list of what is new. Your tasks are kept. The first time, Android asks you to allow the app to install updates. You can also tap **"Check for updates"** in the settings.
 
 Each download is compared with its published SHA-256 checksum, and Android only accepts updates signed with the same key as the installed app.
 
@@ -80,6 +81,7 @@ No account, no ads, no tracking. Your tasks are stored on your phone. They only 
 |---|---|
 | Display over other apps | Showing the tiles |
 | Foreground service, start after reboot | Keeping the tiles there |
+| Usage access (optional) | Seeing which app is open, only if you use "Home screen only" or exceptions. Checked on your phone, never stored or sent |
 | Notifications (optional) | A status line with the number of due tasks |
 | Internet, install apps | Fetching updates from this repository, nothing else |
 
