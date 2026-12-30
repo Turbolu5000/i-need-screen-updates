@@ -13,13 +13,13 @@
   · Android 8 or newer
 </p>
 
-Reminders are easy to swipe away. These aren't. Every task that is due sits on top of your home screen and your apps as a tile of brushed aluminium, right where you were about to tap. The only way to get rid of it is to do the task and hold the tile to check it off.
+Reminders are easy to swipe away. These aren't. Every task that is due sits on top of your home screen and your apps as a tile of brushed aluminium, right where you were about to tap. It stays there until you do the task and hold the tile to check it off.
 
 <p align="center">
-  <img src="images/home.png" width="230" alt="Home screen with five aluminium tiles covering app icons, one of them opened to show its title">
-  <img src="images/list.png" width="200" alt="Task list with sections for due, upcoming and completed tasks">
-  <img src="images/edit.png" width="200" alt="Editing a daily task with three reminder times">
-  <img src="images/symbols.png" width="200" alt="Symbol picker with categories">
+  <img src="images/home.png" width="24%" alt="Home screen with five aluminium tiles covering app icons, one of them opened to show its title">
+  <img src="images/list.png" width="24%" alt="Task list with sections for due, upcoming and completed tasks">
+  <img src="images/edit.png" width="24%" alt="Editing a daily task with three reminder times">
+  <img src="images/symbols.png" width="24%" alt="Symbol picker with categories">
 </p>
 <p align="center"><sub>First picture: illustration of the tiles on a home screen. The others show the app itself.</sub></p>
 
