@@ -36,24 +36,27 @@ Tiles start in the top left corner, five in a row and six at most. The next ones
 ## Features
 
 - **One-off or recurring tasks:** daily, weekly, every two weeks, monthly, yearly, or every X days, weeks, months or years, forever or until an end date
+- **On the weekdays you pick:** Monday to Friday, every other Wednesday, or the 2nd Wednesday or last Friday of the month
 - **Several times a day** for a single task, for example 8:00, 13:00 and 20:00
 - **172 symbols**, or simply the first letter of the task
 - **Make it yours:** aluminium, black metal or matte black tiles, or your own colours with a colour wheel, sharp or rounded corners, tile size, number of tiles, and where on the screen they start (any corner, top, bottom or random)
 - **Home screen only, or with exceptions:** hide the tiles while any app is open, or only over apps you choose
+- **Stats:** how many tasks you finished, how long each one lay around, your streaks, and some useless facts
 - **English and German**
 - **Vacation mode** hides the tiles while tasks still become due. You decide which ones may cover the screen anyway.
 - **Undo** after checking off or deleting a task in the app
-- **Export and import** all tasks as a file
+- **Export and import** all tasks and stats as a file
 - **Tablets and foldables:** list and editor side by side, plus keyboard shortcuts
 - **Updates inside the app**
 
 Missed dates of a recurring task don't pile up: check it off once and it continues with the next date.
 
 <details>
-<summary>Design and symbols</summary>
+<summary>Stats, design and symbols</summary>
 <p align="center">
-  <img src="images/settings.png" width="40%" alt="Design options for tile material, corners, size, number and starting position">
-  <img src="images/symbols.png" width="40%" alt="Symbol picker with categories">
+  <img src="images/stats.png" width="32%" alt="Stats with total, streaks, the last seven days and a ranking">
+  <img src="images/settings.png" width="32%" alt="Design options for tile material, corners, size, number and starting position">
+  <img src="images/symbols.png" width="32%" alt="Symbol picker with categories">
 </p>
 </details>
 
@@ -75,7 +78,7 @@ Each download is compared with its published SHA-256 checksum, and Android only 
 
 ## Permissions and privacy
 
-No account, no ads, no tracking. Your tasks are stored on your phone. They only leave it if you export them, or as part of Android's own backup if you have that turned on.
+No account, no ads, no tracking. Your tasks and stats are stored on your phone. They only leave it if you export them, or as part of Android's own backup if you have that turned on.
 
 | Permission | What it is for |
 |---|---|
