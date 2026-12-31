@@ -38,8 +38,8 @@ Tiles start in the top left corner, five in a row and six at most. The next ones
 - **One-off or recurring tasks:** daily, weekly, every two weeks, monthly, yearly, or every X days, weeks, months or years, forever or until an end date
 - **On the weekdays you pick:** Monday to Friday, every other Wednesday, or the 2nd Wednesday or last Friday of the month
 - **Several times a day** for a single task, for example 8:00, 13:00 and 20:00
-- **172 symbols**, or simply the first letter of the task
-- **Make it yours:** aluminium, black metal or matte black tiles, or your own colours with a colour wheel, sharp or rounded corners, tile size, number of tiles, and where on the screen they start (any corner, top, bottom or random)
+- **172 symbols** with a search that understands English and German, or simply the first letter of the task
+- **Make it yours:** aluminium, black metal or matte black tiles, or your own colours with a colour wheel, sharp or rounded corners, tile size, number of tiles, and where on the screen they start (tap any corner, top, bottom or random on a preview phone)
 - **Home screen only, or with exceptions:** hide the tiles while any app is open, or only over apps you choose
 - **Stats:** how many tasks you finished, how long each one lay around, your streaks, and some useless facts
 - **English and German**
