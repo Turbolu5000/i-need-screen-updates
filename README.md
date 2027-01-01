@@ -49,7 +49,7 @@ Tiles start in the top left corner, five in a row and six at most. The next ones
 - **Tablets and foldables:** list and editor side by side, plus keyboard shortcuts
 - **Updates inside the app**
 
-Missed dates of a recurring task don't pile up: check it off once and it continues with the next date.
+Missed dates of a recurring task normally don't pile up: check it off once and it continues with the next date. If you want them to, turn on **"Trigger repeatedly"** for that task. Its tile then shows 2×, 3× and so on, or you get one tile per date. Either way, the oldest date is completed first.
 
 <details>
 <summary>Stats, design and symbols</summary>
