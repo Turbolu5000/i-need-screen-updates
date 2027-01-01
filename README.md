@@ -70,6 +70,16 @@ Missed dates of a recurring task normally don't pile up: check it off once and i
 
 **The tiles disappear after a while?** Your phone's battery saver is stopping the app. Set battery usage to **"Unrestricted"** in the app info.
 
+## Coming from version 0.15 or older?
+
+Version 0.16 is signed with a new key, so Android refuses to install it over an older version. You only have to do this once:
+
+1. In the old app, open the settings and tap **"Export"**. Your stats are included.
+2. Uninstall the old app, then install the latest APK from above.
+3. Open the new app and tap **"Import"** in the settings. Allow the tiles again and choose your design, these settings are not part of the file.
+
+Do not uninstall before exporting, or your tasks are gone.
+
 ## Updates
 
 The app looks for a new version once a day when you open it, and offers it at the top of the list, together with a short list of what is new. Your tasks are kept. The first time, Android asks you to allow the app to install updates. You can also tap **"Check for updates"** in the settings.
@@ -93,3 +103,11 @@ No account, no ads, no tracking. Your tasks and stats are stored on your phone. 
 - Android does not let any app cover the status bar or the lock screen.
 - Some apps and system dialogs, such as banking apps, hide the tiles while they are open.
 - This repository only contains the finished app. The source code is not public.
+
+## Feedback
+
+Found a bug or missing something? [Open an issue](https://github.com/Turbolu5000/i-need-screen-updates/issues). Please include your phone model, Android version and the app version from the bottom of the settings.
+
+## License
+
+Freeware: free to use and to pass on unmodified, but not to sell or modify. See [LICENSE.txt](LICENSE.txt). The open source components inside are licensed under the [Apache License 2.0](LICENSE-APACHE-2.0.txt).
