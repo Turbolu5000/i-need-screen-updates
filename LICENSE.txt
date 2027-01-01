@@ -1,0 +1,33 @@
+I have some tasks but I need screen
+Copyright (c) 2026-2027 Turbolu5000. All rights reserved except as granted below.
+
+FREEWARE LICENSE
+
+1. You may install and use this app free of charge, privately and at work, on
+   as many devices as you like.
+
+2. You may pass on the unmodified APK file free of charge, together with this
+   license.
+
+3. You may not
+   a) sell the app, rent it out or charge for access to it,
+   b) distribute modified versions of it, or
+   c) present it as your own work.
+   Rights that the law gives you and that cannot be excluded by a license
+   remain unaffected.
+
+4. Your tasks and any other data you enter belong to you.
+
+5. The app is provided "as is", without warranty of any kind, express or
+   implied. To the extent permitted by law, the author is not liable for any
+   damage arising from its use, for example missed tasks or lost data. Do not
+   rely on it as your only reminder for anything that affects health or safety.
+   Liability that cannot be excluded by law, such as for intent or gross
+   negligence, remains unaffected.
+
+THIRD-PARTY SOFTWARE
+
+The app contains open source components, among them AndroidX, Jetpack Compose,
+Kotlin and the kotlinx libraries. They are licensed under the Apache License,
+Version 2.0 (see LICENSE-APACHE-2.0.txt). That license, not the one above,
+applies to these components.
